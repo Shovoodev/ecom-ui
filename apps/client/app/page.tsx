@@ -1,8 +1,9 @@
+import ProductList from "@/components/ProductList";
+
 export default function Home() {
   return (
     <div>
-      {" "}
-      <h1> hellow worls</h1>
+      <ProductList category="" params="products" />
     </div>
   );
 }
